@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio de Mariem Rassas, étudiante en E-Business et future Digital Project Manager.">
+<title>Mariem Rassas | Portfolio</title>
+<style>
+:root{--bg:#0d0b18;--panel:#171426;--panel2:#211b35;--text:#f7f4ff;--muted:#b8b0ca;--accent:#b69cff;--accent2:#e0d4ff;--line:rgba(255,255,255,.11);--shadow:0 20px 60px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#2a1e48 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(13,11,24,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:999px;background:var(--accent);color:#171126;font-weight:750;border:1px solid var(--accent);transition:.2s;cursor:pointer}.btn:hover{transform:translateY(-2px);background:var(--accent2)}.btn.secondary{background:transparent;color:var(--text);border-color:var(--line)}.btn.small{padding:8px 14px;font-size:.88rem}
+.hero{padding:100px 0 84px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:55px;min-height:610px}.eyebrow{color:var(--accent);font-weight:750;text-transform:uppercase;letter-spacing:.17em;font-size:.78rem}.hero h1{font-size:clamp(2.8rem,7vw,5.4rem);line-height:1.02;letter-spacing:-.055em;margin:16px 0 20px}.hero h1 span{color:var(--accent)}.lead{font-size:1.12rem;color:var(--muted);max-width:650px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.hero-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(182,156,255,.17),rgba(255,255,255,.035));border-radius:28px;padding:28px;box-shadow:var(--shadow);transform:rotate(2deg)}.monogram{width:100%;aspect-ratio:1/1;border-radius:22px;background:linear-gradient(135deg,#c9b6ff,#7358a9);display:grid;place-items:center;color:#211638;font-size:5rem;font-weight:900;letter-spacing:-.08em}.hero-card p{color:var(--muted);margin:18px 0 0;text-align:center;font-size:.9rem}
+section{padding:76px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:34px}.section-head .eyebrow{margin-bottom:8px}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;line-height:1.1;margin:0}.section-head p{color:var(--muted);max-width:650px}
+.about-grid,.resume-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:25px}.panel h3{margin:0 0 12px;font-size:1.15rem}.panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.fact{background:var(--panel2);border-radius:14px;padding:14px}.fact small{display:block;color:var(--muted);font-size:.75rem}.fact strong{font-size:.95rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}.skill-card .symbol{font-size:1.5rem;color:var(--accent)}.skill-card h3{margin:8px 0}.skill-card p{margin:0;color:var(--muted);font-size:.93rem}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.tag{border:1px solid rgba(182,156,255,.3);background:rgba(182,156,255,.09);color:var(--accent2);border-radius:999px;padding:7px 12px;font-size:.85rem}
+.timeline{display:grid;gap:15px}.timeline-item{border-left:2px solid var(--accent);padding:2px 0 4px 20px}.timeline-item .date{color:var(--accent);font-size:.8rem;font-weight:750;text-transform:uppercase;letter-spacing:.08em}.timeline-item h3{margin:4px 0}.timeline-item p{margin:0;color:var(--muted)}
+.cv-top{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-bottom:24px}.cv{background:#fff;color:#282333;border-radius:24px;padding:34px;box-shadow:var(--shadow)}.cv h2{font-size:2rem;line-height:1.1;margin:0}.cv .cv-role{color:#7054a6;font-weight:750;margin:7px 0 14px}.cv .cv-contact{font-size:.88rem;color:#655f70}.cv hr{border:0;border-top:1px solid #e8e3ef;margin:22px 0}.cv h3{font-size:.88rem;text-transform:uppercase;letter-spacing:.12em;color:#7054a6;margin:0 0 8px}.cv p,.cv li{font-size:.91rem;color:#4e4958}.cv ul{margin:7px 0 0;padding-left:19px}.cv-columns{display:grid;grid-template-columns:1.1fr .9fr;gap:30px}.cv-block{margin-bottom:20px}.cv .tag{background:#f2edfb;color:#5d4788;border-color:#e4daf6}
+.contact-box{background:linear-gradient(120deg,#2a2140,#171426);border:1px solid var(--line);border-radius:26px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact-box h2{font-size:2rem;margin:0 0 8px}.contact-box p{color:var(--muted);margin:0}.contact-links{display:flex;flex-direction:column;gap:8px;color:var(--accent2);font-size:.95rem}
+footer{padding:28px 0;color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:70px 0 55px;gap:32px}.hero-card{max-width:280px}.about-grid,.resume-grid,.cv-columns{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.contact-box{align-items:flex-start;flex-direction:column}.cv-top{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.cv{padding:23px}.facts{grid-template-columns:1fr 1fr}}
+@media print{body{background:#fff;color:#222}.no-print,header,footer,#accueil,#apropos,#competences,#parcours,#contact{display:none!important}#cv{display:block!important;padding:0;border:0}.wrap{width:100%}.cv{box-shadow:none;border-radius:0;padding:0}.cv p,.cv li{color:#333}}
+</style>
+</head>
+<body>
+<header class="no-print"><div class="wrap"><nav>
+<a class="brand" href="#accueil">MARIEM<span>.</span></a>
+<div class="navlinks"><a href="#apropos">À propos</a><a href="#competences">Compétences</a><a href="#parcours">Parcours</a><a href="#cv">Mon CV</a><a href="#contact">Contact</a></div>
+<a class="btn small" href="#cv">Voir mon CV</a>
+</nav></div></header>
+<main>
+<div class="wrap">
+<section class="hero" id="accueil" style="border:0">
+<div><div class="eyebrow">Portfolio personnel · Tunis, Tunisie</div>
+<h1>Bonjour, je suis<br><span>Mariem Rassas.</span></h1>
+<p class="lead">Étudiante en deuxième année E-Business à l’ESSECT, passionnée par le digital, les nouvelles technologies et la gestion de projets. Mon objectif : transformer les idées en projets numériques utiles et innovants.</p>
+<div class="actions"><a class="btn" href="#cv">Découvrir mon CV</a><a class="btn secondary" href="#contact">Me contacter</a></div></div>
+<div class="hero-card"><div class="monogram">MR</div><p>Curiosité · Créativité · Esprit d’initiative</p></div>
+</section>
+
+<section id="apropos">
+<div class="section-head"><div class="eyebrow">Qui suis-je ?</div><h2>À propos de moi</h2><p>Un profil business & technologie, avec l’envie d’apprendre, de collaborer et de contribuer à des projets digitaux.</p></div>
+<div class="about-grid">
+<div class="panel"><h3>Mon profil</h3><p>Je suis une étudiante motivée et créative en E-Business. Je m’intéresse particulièrement à la gestion de projets digitaux, à la transformation numérique et aux technologies émergentes. J’aime coordonner les idées, chercher des solutions efficaces et apprendre continuellement.</p></div>
+<div class="panel"><h3>Mon objectif professionnel</h3><p>Évoluer vers le métier de <strong>Digital Project Manager</strong>, participer à la planification et au suivi de projets numériques, faciliter la collaboration entre les équipes et contribuer à la réussite des projets.</p>
+<div class="facts"><div class="fact"><small>Formation</small><strong>E-Business · 2ᵉ année</strong></div><div class="fact"><small>Établissement</small><strong>ESSECT · Tunisie</strong></div></div></div>
+</div>
+</section>
+
+<section id="competences">
+<div class="section-head"><div class="eyebrow">Ce que je sais faire</div><h2>Mes compétences</h2><p>Des bases techniques et business que je souhaite approfondir à travers des projets et des expériences professionnelles.</p></div>
+<div class="cards">
+<div class="skill-card"><div class="symbol">⌘</div><h3>Développement web</h3><p>Création de pages web et bases de l’interactivité côté client.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
+<div class="skill-card"><div class="symbol">▤</div><h3>Technologies & données</h3><p>Notions de programmation, bases de données, intelligence artificielle et analyse de données.</p><div class="tags"><span class="tag">Database Management</span><span class="tag">AI Fundamentals</span><span class="tag">Data Analysis</span></div></div>
+<div class="skill-card"><div class="symbol">◈</div><h3>Business & gestion</h3><p>Connaissances en E-Business, organisation et principes de gestion de projet.</p><div class="tags"><span class="tag">Digital Business</span><span class="tag">Project Management</span><span class="tag">Microsoft Office</span></div></div>
+</div>
+<div class="panel" style="margin-top:18px"><h3>Qualités personnelles</h3><div class="tags"><span class="tag">Leadership & initiative</span><span class="tag">Communication</span><span class="tag">Travail en équipe</span><span class="tag">Créativité</span><span class="tag">Résolution de problèmes</span><span class="tag">Organisation</span><span class="tag">Curiosité</span><span class="tag">Adaptabilité</span></div></div>
+</section>
+
+<section id="parcours">
+<div class="section-head"><div class="eyebrow">Études & apprentissage</div><h2>Mon parcours</h2></div>
+<div class="resume-grid">
+<div class="panel"><h3>Formation</h3><div class="timeline"><div class="timeline-item"><div class="date">En cours</div><h3>Licence en E-Business · 2ᵉ année</h3><p>ESSECT — Tunisie</p><p>Formation orientée vers le numérique, le business et les technologies de l’information.</p></div></div></div>
+<div class="panel"><h3>Certifications</h3><div class="timeline"><div class="timeline-item"><div class="date">Formation d’un mois · week-ends</div><h3>Artificial Intelligence and Data Analysis Certificate</h3><p>Formation complémentaire en intelligence artificielle et analyse de données.</p></div></div></div>
+</div>
+<div class="panel" style="margin-top:18px"><h3>Domaines qui m’intéressent</h3><div class="tags"><span class="tag">Digital Project Management</span><span class="tag">Digital Transformation</span><span class="tag">Artificial Intelligence</span><span class="tag">Web Development</span><span class="tag">Emerging Technologies</span></div></div>
+</section>
+
+<section id="cv">
+<div class="cv-top no-print"><div><div class="eyebrow">Version synthétique</div><h2>Mon curriculum vitæ</h2><p style="color:var(--muted);margin:6px 0 0">Tu peux imprimer cette section ou l’enregistrer en PDF.</p></div><button class="btn" onclick="window.print()">↓ Télécharger / Imprimer mon CV</button></div>
+<div class="cv">
+<h2>Mariem Rassas</h2><div class="cv-role">Étudiante E-Business · Aspiring Digital Project Manager</div>
+<div class="cv-contact">Tunis, Tunisie &nbsp;·&nbsp; 52651662 &nbsp;·&nbsp; mariemrassas7@gmail.com</div>
+<hr>
+<div class="cv-block"><h3>Profil</h3><p>Étudiante motivée et créative en deuxième année E-Business à l’ESSECT. Intéressée par la gestion de projets digitaux, la transformation numérique et les technologies émergentes. Je possède des connaissances de base en développement web et en bases de données. Je souhaite développer mon expérience professionnelle et contribuer à des projets numériques innovants.</p></div>
+<div class="cv-columns">
+<div>
+<div class="cv-block"><h3>Formation</h3><p><strong>Licence en E-Business — 2ᵉ année</strong><br>ESSECT, Tunisie</p></div>
+<div class="cv-block"><h3>Certification</h3><p><strong>Artificial Intelligence and Data Analysis Certificate</strong><br>Formation d’un mois, organisée les week-ends.</p></div>
+<div class="cv-block"><h3>Compétences techniques</h3><ul><li>HTML, CSS, JavaScript</li><li>Gestion des bases de données</li><li>Fondamentaux de la programmation</li><li>Fondamentaux de l’IA et de l’analyse de données</li><li>Digital Business</li><li>Notions de gestion de projet</li><li>Microsoft Office</li></ul></div>
+</div>
+<div>
+<div class="cv-block"><h3>Compétences personnelles</h3><ul><li>Leadership et esprit d’initiative</li><li>Communication et travail en équipe</li><li>Créativité et innovation</li><li>Résolution de problèmes</li><li>Prise de décision</li><li>Organisation et planification</li><li>Curiosité et adaptabilité</li></ul></div>
+<div class="cv-block"><h3>Centres d’intérêt professionnels</h3><div class="tags"><span class="tag">Gestion de projets digitaux</span><span class="tag">Transformation digitale</span><span class="tag">Intelligence artificielle</span><span class="tag">Technologies émergentes</span></div></div>
+<div class="cv-block"><h3>Projet professionnel</h3><p>Développer mon parcours vers le métier de Digital Project Manager et contribuer à la coordination de projets numériques innovants.</p></div>
+</div></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact-box"><div><div class="eyebrow">Restons en contact</div><h2>Un projet ou une opportunité ?</h2><p>Je serais ravie d’échanger avec vous.</p></div><div class="contact-links"><a href="mailto:mariemrassas7@gmail.com">✉ mariemrassas7@gmail.com</a><a href="tel:+21652651662">☎ +216 52 651 662</a><span>⌖ Tunis, Tunisie</span></div></div>
+</section>
+</div>
+</main>
+<footer><div class="wrap footer-inner"><span>© 2026 Mariem Rassas · Portfolio personnel</span><a href="#accueil">Retour en haut ↑</a></div></footer>
+</body></html>
